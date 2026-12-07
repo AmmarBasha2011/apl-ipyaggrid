@@ -1,0 +1,20 @@
+{
+  "name": "ipyaggrid",
+  "package": "ipyaggrid",
+  "version": "1.0.0",
+  "title": "مكتبة ipyaggrid — مكتبة ipyaggrid للغة APL للغة APL",
+  "description": "مكتبة ipyaggrid للغة APL. كلمات عربية للغة APL تلف حزمة ipyaggrid.",
+  "entry": "ipyaggrid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipyaggrid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipyaggrid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipyaggrid"
+}
