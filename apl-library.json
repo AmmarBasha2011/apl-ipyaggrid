@@ -3,7 +3,7 @@
  "package": "ipyaggrid",
  "version": "1.0.0",
  "title": "مكتبة ipyaggrid للغة APL",
- "description": "مكتبة ipyaggrid للغة APL. كلمات عربية للغة APL تلف حزمة ipyaggrid.",
+ "description": "جداول ag-grid داخل دفاتر Jupyter بأسماء عربية: معاملات البناء ومعالجة مدخلاتها.",
  "entry": "ipyaggrid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
